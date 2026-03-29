@@ -5,6 +5,7 @@ import jakarta.validation.constraints.Size;
 
 public class LoginRequest {
 
+
     @NotBlank
     @Size(min = 3, max = 160)
     private String identifier; // username OR email
